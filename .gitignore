@@ -1,0 +1,27 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Asset meta files (如果你是团队开发，通常保留.meta，但如果为了减小体积也可以取消注释)
+# *.meta
+
+# Visual Studio cache
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Unity3D generated meta files
+*.pidb
+*.userprefs
+
+# Windows
+Thumbs.db
+ehthumbs_vista.db
+Desktop.ini
